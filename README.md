@@ -17,6 +17,9 @@
   <a href="https://qiita.com/yuuchubu39"><img alt="qiita" width="30px" src="https://simpleicons.org/icons/qiita.svg" /></a>
 </p>
 <p align="left">
+  <a href="https://www.credly.com/badges/1e7b884f-8ed3-4221-a383-3d7192fed8ab/public_url">
+    <img src="https://images.credly.com/size/680x680/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png" width="120"/>
+  </a>
   <a href="https://www.credly.com/badges/80038c64-e6d2-44d9-821e-aa4ab85c23fa/public_url">
     <img src="https://images.credly.com/size/680x680/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" width="120"/>
   </a>
